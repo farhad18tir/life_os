@@ -1,0 +1,8 @@
+{
+  "name": "LIFE OS",
+  "description": "Multilingual personal operating system for goals, projects, tasks, habits, skills, books, media, journal, and public professional portfolio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
